@@ -1,0 +1,44 @@
+import 'dart:io';
+
+import 'package:flutter/material.dart';
+import 'package:fluttertoast/fluttertoast.dart';
+import 'package:image_picker/image_picker.dart';
+
+Future<File?> pickImage() async {
+  File? image;
+  final picker = ImagePicker();
+  final file = await picker.pickImage(
+    source: ImageSource.gallery,
+    maxHeight: 700,
+    maxWidth: 700,
+  );
+  if (file != null) {
+    image = File(file.path);
+  }
+  return image;
+}
+Future<File?> pickvideo() async {
+  File? video;
+  final picker = ImagePicker();
+  final file = await picker.pickVideo(
+    source: ImageSource.gallery,
+    maxDuration: const Duration(minutes: 5)
+   
+  );
+  if (file != null) {
+    video = File(file.path);
+  }
+  return video;
+}
+
+void showToastMessage({
+  required String Text,
+}) {
+  Fluttertoast.showToast(
+    msg: Text,
+    backgroundColor: Colors.black54,
+    fontSize: 18,
+    toastLength: Toast.LENGTH_LONG,
+    gravity: ToastGravity.BOTTOM,
+  );
+}

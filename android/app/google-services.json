@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "179769436216",
+    "project_id": "facebook-app-a83c7",
+    "storage_bucket": "facebook-app-a83c7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:179769436216:android:b122847d06e12aeec55ecd",
+        "android_client_info": {
+          "package_name": "com.facebook.app.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsbnY1GGn4WgfOEc3G4fiuiaDnQSKQwI0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
